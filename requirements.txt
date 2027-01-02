@@ -1,0 +1,8 @@
+streamlit>=1.35
+numpy
+scipy
+astropy
+scikit-learn
+plotly
+lightkurve>=2.5
+pytest
